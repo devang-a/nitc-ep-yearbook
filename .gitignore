@@ -1,0 +1,15 @@
+.DS_Store
+node_modules/
+test-results/
+playwright-report/
+.env
+.env.*
+!.env.example
+data/
+*.sqlite*
+.wrangler/
+.dev.vars
+.dev.vars.*
+dist/
+backups/
+!.dev.vars.example
